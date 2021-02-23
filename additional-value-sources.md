@@ -1,0 +1,1 @@
+Sometimes we want to use not only command line params. For example get some values from a config file. To do it we need to implement `IArgValueSource` and register it with `commandLineParser.AddAdditionalArgValueSource(new ConfigFileArgValueSource());`. 
